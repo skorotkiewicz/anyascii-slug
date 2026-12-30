@@ -25,4 +25,4 @@ slugify('Café au Lait');
 
 ## License
 
-ISC
+MIT
