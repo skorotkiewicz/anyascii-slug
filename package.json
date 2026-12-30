@@ -1,6 +1,6 @@
 {
 	"name": "anyascii-slug",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Slugify strings by transliterating with any-ascii",
 	"type": "module",
 	"exports": "./index.js",
@@ -8,6 +8,7 @@
 	"files": [
 		"index.js",
 		"index.d.ts",
+		"LICENSE",
 		"README.md"
 	],
 	"dependencies": {
@@ -18,7 +19,7 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/anyascii/anyascii-slug.git"
+		"url": "git+https://github.com/skorotkiewicz/anyascii-slug.git"
 	},
 	"keywords": [
 		"slug",
@@ -28,6 +29,6 @@
 		"unicode",
 		"ascii"
 	],
-	"author": "comforpedia",
-	"license": "ISC"
+	"author": "Sebastian Korotkiewicz",
+	"license": "MIT"
 }
