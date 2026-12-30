@@ -1,0 +1,33 @@
+{
+	"name": "anyascii-slug",
+	"version": "1.0.0",
+	"description": "Slugify strings by transliterating with any-ascii",
+	"type": "module",
+	"exports": "./index.js",
+	"types": "./index.d.ts",
+	"files": [
+		"index.js",
+		"index.d.ts",
+		"README.md"
+	],
+	"dependencies": {
+		"any-ascii": "^0.3.3"
+	},
+	"scripts": {
+		"test": "node ./test.js"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/anyascii/anyascii-slug.git"
+	},
+	"keywords": [
+		"slug",
+		"slugify",
+		"any-ascii",
+		"transliteration",
+		"unicode",
+		"ascii"
+	],
+	"author": "comforpedia",
+	"license": "ISC"
+}
